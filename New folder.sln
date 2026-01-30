@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CPE433-66", "CPE433-66", "{A8F661A7-F801-73FA-A1CC-2AA6F73F049F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DNWS", "CPE433-66\DNWS.csproj", "{49C70DBB-CDC0-24AF-AD34-49720F540BB2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49C70DBB-CDC0-24AF-AD34-49720F540BB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49C70DBB-CDC0-24AF-AD34-49720F540BB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49C70DBB-CDC0-24AF-AD34-49720F540BB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49C70DBB-CDC0-24AF-AD34-49720F540BB2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{49C70DBB-CDC0-24AF-AD34-49720F540BB2} = {A8F661A7-F801-73FA-A1CC-2AA6F73F049F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C3A0F87-4134-4137-930E-AC99F6B210A8}
+	EndGlobalSection
+EndGlobal
